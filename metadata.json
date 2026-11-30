@@ -40,17 +40,17 @@
     "cncidr": {
       "duplicates_removed": 0,
       "input": "ruleset/cncidr.txt",
-      "input_rule_count": 9665,
-      "input_sha256": "c38344e4bb36f0fe349bdc54a178b7b13d1bcee3cc89896625a8c70806da8756",
-      "output_rule_count": 9665,
+      "input_rule_count": 9735,
+      "input_sha256": "5b9110d1df21b221b0cd771cfae9a935e8bc4b529f7ab2a1a6baa583b17f58cc",
+      "output_rule_count": 9735,
       "outputs": {
         "cncidr.txt": {
-          "bytes": 231421,
-          "sha256": "e5c6319a7f0fcf215b944d5900593a59eb7ea2f6cffc014bf6a66a90bd22b0c3"
+          "bytes": 233249,
+          "sha256": "ea84d94e400617fd39737310d74c811416713e16d52dc302ce51328662f82bf8"
         },
         "ruleset/cncidr.txt": {
-          "bytes": 231421,
-          "sha256": "e5c6319a7f0fcf215b944d5900593a59eb7ea2f6cffc014bf6a66a90bd22b0c3"
+          "bytes": 233249,
+          "sha256": "ea84d94e400617fd39737310d74c811416713e16d52dc302ce51328662f82bf8"
         }
       }
     },
@@ -74,17 +74,17 @@
     "gfw": {
       "duplicates_removed": 0,
       "input": "ruleset/gfw.txt",
-      "input_rule_count": 4481,
-      "input_sha256": "c1b63582e854579248be493a9235749dea9ae7b3dc4d18af521d31ce337f864e",
-      "output_rule_count": 4481,
+      "input_rule_count": 4484,
+      "input_sha256": "c5c7cf13873579971fb868dff9b5525a786624467c41947dbfe6a2986c6639e1",
+      "output_rule_count": 4484,
       "outputs": {
         "gfw.txt": {
-          "bytes": 122985,
-          "sha256": "c1b63582e854579248be493a9235749dea9ae7b3dc4d18af521d31ce337f864e"
+          "bytes": 123062,
+          "sha256": "c5c7cf13873579971fb868dff9b5525a786624467c41947dbfe6a2986c6639e1"
         },
         "ruleset/gfw.txt": {
-          "bytes": 122985,
-          "sha256": "c1b63582e854579248be493a9235749dea9ae7b3dc4d18af521d31ce337f864e"
+          "bytes": 123062,
+          "sha256": "c5c7cf13873579971fb868dff9b5525a786624467c41947dbfe6a2986c6639e1"
         }
       }
     },
@@ -159,34 +159,34 @@
     "proxy": {
       "duplicates_removed": 0,
       "input": "ruleset/proxy.txt",
-      "input_rule_count": 27271,
-      "input_sha256": "a6a9df94e2ccf72f076e437332606c862192b1de3c41b9d7842b8009259fc9c3",
-      "output_rule_count": 27271,
+      "input_rule_count": 27294,
+      "input_sha256": "e9b270942927425a3c9bca4a24adf6a7a499b5018db6fe716d8f64840f3fc9a8",
+      "output_rule_count": 27294,
       "outputs": {
         "proxy.txt": {
-          "bytes": 781079,
-          "sha256": "a6a9df94e2ccf72f076e437332606c862192b1de3c41b9d7842b8009259fc9c3"
+          "bytes": 781709,
+          "sha256": "e9b270942927425a3c9bca4a24adf6a7a499b5018db6fe716d8f64840f3fc9a8"
         },
         "ruleset/proxy.txt": {
-          "bytes": 781079,
-          "sha256": "a6a9df94e2ccf72f076e437332606c862192b1de3c41b9d7842b8009259fc9c3"
+          "bytes": 781709,
+          "sha256": "e9b270942927425a3c9bca4a24adf6a7a499b5018db6fe716d8f64840f3fc9a8"
         }
       }
     },
     "reject": {
       "duplicates_removed": 0,
       "input": "ruleset/reject.txt",
-      "input_rule_count": 201556,
-      "input_sha256": "4ce33e301aa76cb306e090381b0eaa38e7d5fd6a181b34a89715cbc2f676da03",
-      "output_rule_count": 201556,
+      "input_rule_count": 205505,
+      "input_sha256": "a75e65e29695fc4edf638f9f0b4e1d10c894405d8c32f0784bb2ba4db9a1f607",
+      "output_rule_count": 205505,
       "outputs": {
         "reject.txt": {
-          "bytes": 7045956,
-          "sha256": "e65202f224c29c11de512ac7d04e2c7fa234a49557d74a0bf6c1362b8e574249"
+          "bytes": 7185494,
+          "sha256": "77ab0731db1478998cc639d4f88705f8639e4f727b55aa23b857311f50b20b30"
         },
         "ruleset/reject.txt": {
-          "bytes": 7045956,
-          "sha256": "e65202f224c29c11de512ac7d04e2c7fa234a49557d74a0bf6c1362b8e574249"
+          "bytes": 7185494,
+          "sha256": "77ab0731db1478998cc639d4f88705f8639e4f727b55aa23b857311f50b20b30"
         }
       }
     },
@@ -229,6 +229,6 @@
   "upstream": {
     "branch": "release",
     "repository": "Loyalsoldier/surge-rules",
-    "sha": "19b98c30dd908284e956d8433ee8ff299bfe44b7"
+    "sha": "b8272120af9137789d6b2f43f1534d29dfcb2a1b"
   }
 }
