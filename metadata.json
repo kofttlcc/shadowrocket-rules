@@ -40,51 +40,51 @@
     "cncidr": {
       "duplicates_removed": 0,
       "input": "ruleset/cncidr.txt",
-      "input_rule_count": 9735,
-      "input_sha256": "5b9110d1df21b221b0cd771cfae9a935e8bc4b529f7ab2a1a6baa583b17f58cc",
-      "output_rule_count": 9735,
+      "input_rule_count": 5402,
+      "input_sha256": "bbd19dbb69cab21364b4f9797070699751df7d96c7ed09fe626ffd477b98264b",
+      "output_rule_count": 5402,
       "outputs": {
         "cncidr.txt": {
-          "bytes": 233249,
-          "sha256": "ea84d94e400617fd39737310d74c811416713e16d52dc302ce51328662f82bf8"
+          "bytes": 129940,
+          "sha256": "2f270ffd30b5f5c4ecc686379a78a73c763df0056c181fdbe5a1ce965cdca02b"
         },
         "ruleset/cncidr.txt": {
-          "bytes": 233249,
-          "sha256": "ea84d94e400617fd39737310d74c811416713e16d52dc302ce51328662f82bf8"
+          "bytes": 129940,
+          "sha256": "2f270ffd30b5f5c4ecc686379a78a73c763df0056c181fdbe5a1ce965cdca02b"
         }
       }
     },
     "direct": {
       "duplicates_removed": 0,
       "input": "ruleset/direct.txt",
-      "input_rule_count": 110250,
-      "input_sha256": "27c2bbe203d8bce3c4971043d20c0d2cd964d0f0aa96d48cb431024664062a17",
-      "output_rule_count": 110250,
+      "input_rule_count": 109481,
+      "input_sha256": "4b641f16a3c6ce9fd7ccf9ac88772e4ee621d6a2f4a63ea18ace9c7222d92ee3",
+      "output_rule_count": 109481,
       "outputs": {
         "direct.txt": {
-          "bytes": 2936632,
-          "sha256": "27c2bbe203d8bce3c4971043d20c0d2cd964d0f0aa96d48cb431024664062a17"
+          "bytes": 2915266,
+          "sha256": "4b641f16a3c6ce9fd7ccf9ac88772e4ee621d6a2f4a63ea18ace9c7222d92ee3"
         },
         "ruleset/direct.txt": {
-          "bytes": 2936632,
-          "sha256": "27c2bbe203d8bce3c4971043d20c0d2cd964d0f0aa96d48cb431024664062a17"
+          "bytes": 2915266,
+          "sha256": "4b641f16a3c6ce9fd7ccf9ac88772e4ee621d6a2f4a63ea18ace9c7222d92ee3"
         }
       }
     },
     "gfw": {
       "duplicates_removed": 0,
       "input": "ruleset/gfw.txt",
-      "input_rule_count": 4484,
-      "input_sha256": "c5c7cf13873579971fb868dff9b5525a786624467c41947dbfe6a2986c6639e1",
-      "output_rule_count": 4484,
+      "input_rule_count": 4487,
+      "input_sha256": "8b9235b7cccdb1c9860bfab79b33c0e1c504546438cbdb90449a9ddbb2375d79",
+      "output_rule_count": 4487,
       "outputs": {
         "gfw.txt": {
-          "bytes": 123062,
-          "sha256": "c5c7cf13873579971fb868dff9b5525a786624467c41947dbfe6a2986c6639e1"
+          "bytes": 123153,
+          "sha256": "8b9235b7cccdb1c9860bfab79b33c0e1c504546438cbdb90449a9ddbb2375d79"
         },
         "ruleset/gfw.txt": {
-          "bytes": 123062,
-          "sha256": "c5c7cf13873579971fb868dff9b5525a786624467c41947dbfe6a2986c6639e1"
+          "bytes": 123153,
+          "sha256": "8b9235b7cccdb1c9860bfab79b33c0e1c504546438cbdb90449a9ddbb2375d79"
         }
       }
     },
@@ -125,17 +125,17 @@
     "icloud": {
       "duplicates_removed": 0,
       "input": "ruleset/icloud.txt",
-      "input_rule_count": 52,
-      "input_sha256": "e1e308cf4b291ed59b892044565e393751a921303e93c5c4fce92c429970bb8f",
-      "output_rule_count": 52,
+      "input_rule_count": 53,
+      "input_sha256": "ec9c254feed343029ba04d52317f5ec11d71c18612ba33fa392af1d0a8722491",
+      "output_rule_count": 53,
       "outputs": {
         "icloud.txt": {
-          "bytes": 1419,
-          "sha256": "e1e308cf4b291ed59b892044565e393751a921303e93c5c4fce92c429970bb8f"
+          "bytes": 1455,
+          "sha256": "ec9c254feed343029ba04d52317f5ec11d71c18612ba33fa392af1d0a8722491"
         },
         "ruleset/icloud.txt": {
-          "bytes": 1419,
-          "sha256": "e1e308cf4b291ed59b892044565e393751a921303e93c5c4fce92c429970bb8f"
+          "bytes": 1455,
+          "sha256": "ec9c254feed343029ba04d52317f5ec11d71c18612ba33fa392af1d0a8722491"
         }
       }
     },
@@ -159,34 +159,34 @@
     "proxy": {
       "duplicates_removed": 0,
       "input": "ruleset/proxy.txt",
-      "input_rule_count": 27294,
-      "input_sha256": "e9b270942927425a3c9bca4a24adf6a7a499b5018db6fe716d8f64840f3fc9a8",
-      "output_rule_count": 27294,
+      "input_rule_count": 27305,
+      "input_sha256": "9f24f70f3ba651ece91924b365dc0ed4cd42e7ecf5d28dc214900ee461f454b4",
+      "output_rule_count": 27305,
       "outputs": {
         "proxy.txt": {
-          "bytes": 781709,
-          "sha256": "e9b270942927425a3c9bca4a24adf6a7a499b5018db6fe716d8f64840f3fc9a8"
+          "bytes": 782023,
+          "sha256": "9f24f70f3ba651ece91924b365dc0ed4cd42e7ecf5d28dc214900ee461f454b4"
         },
         "ruleset/proxy.txt": {
-          "bytes": 781709,
-          "sha256": "e9b270942927425a3c9bca4a24adf6a7a499b5018db6fe716d8f64840f3fc9a8"
+          "bytes": 782023,
+          "sha256": "9f24f70f3ba651ece91924b365dc0ed4cd42e7ecf5d28dc214900ee461f454b4"
         }
       }
     },
     "reject": {
       "duplicates_removed": 0,
       "input": "ruleset/reject.txt",
-      "input_rule_count": 205505,
-      "input_sha256": "a75e65e29695fc4edf638f9f0b4e1d10c894405d8c32f0784bb2ba4db9a1f607",
-      "output_rule_count": 205505,
+      "input_rule_count": 209513,
+      "input_sha256": "9e4024a977e12f1f815d6883d0db94ca681d974cb5b21bc26d07f16a6af033ff",
+      "output_rule_count": 209513,
       "outputs": {
         "reject.txt": {
-          "bytes": 7185494,
-          "sha256": "77ab0731db1478998cc639d4f88705f8639e4f727b55aa23b857311f50b20b30"
+          "bytes": 7332087,
+          "sha256": "252c60d1137afb20256c3ef81c186e1515c229e26bc3e403b2e0de670db75ba0"
         },
         "ruleset/reject.txt": {
-          "bytes": 7185494,
-          "sha256": "77ab0731db1478998cc639d4f88705f8639e4f727b55aa23b857311f50b20b30"
+          "bytes": 7332087,
+          "sha256": "252c60d1137afb20256c3ef81c186e1515c229e26bc3e403b2e0de670db75ba0"
         }
       }
     },
@@ -210,17 +210,17 @@
     "tld-not-cn": {
       "duplicates_removed": 0,
       "input": "ruleset/tld-not-cn.txt",
-      "input_rule_count": 829,
-      "input_sha256": "c972891267e6a9ba6b7614c9899ddfff08b35e44ed21bcd904b1e9f96e6092e9",
-      "output_rule_count": 829,
+      "input_rule_count": 817,
+      "input_sha256": "beba4096c5fe5be42c25ecf6463fa096ff963926697882ccb00fc26408ddf8b9",
+      "output_rule_count": 817,
       "outputs": {
         "ruleset/tld-not-cn.txt": {
-          "bytes": 16785,
-          "sha256": "c972891267e6a9ba6b7614c9899ddfff08b35e44ed21bcd904b1e9f96e6092e9"
+          "bytes": 16518,
+          "sha256": "beba4096c5fe5be42c25ecf6463fa096ff963926697882ccb00fc26408ddf8b9"
         },
         "tld-not-cn.txt": {
-          "bytes": 16785,
-          "sha256": "c972891267e6a9ba6b7614c9899ddfff08b35e44ed21bcd904b1e9f96e6092e9"
+          "bytes": 16518,
+          "sha256": "beba4096c5fe5be42c25ecf6463fa096ff963926697882ccb00fc26408ddf8b9"
         }
       }
     }
@@ -229,6 +229,6 @@
   "upstream": {
     "branch": "release",
     "repository": "Loyalsoldier/surge-rules",
-    "sha": "b8272120af9137789d6b2f43f1534d29dfcb2a1b"
+    "sha": "424542fa06827a219ccf0983ad27aeaa2bc9bbaa"
   }
 }
